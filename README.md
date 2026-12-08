@@ -6,9 +6,11 @@
 
 ## 다운로드
 
-[최신 버전 다운로드](../../releases/latest)
+[최신 GitHub 릴리스](https://github.com/appletree-tech/counseling-memo/releases/latest)의 **Assets**에서 `memo.zip`을 내려받아 압축을 풀어 주세요. 압축을 푼 폴더 안의 실행 파일을 실행합니다.
 
-Releases 페이지의 **Assets**에서 파일을 내려받아 실행해 주세요.
+## 첫 메모 작성 및 다시 열기
+
+달력에서 날짜와 일정을 선택하면 해당 기록이 불러와집니다. 메모에 `첫 테스트 메모`와 같은 일반적인 내용을 입력한 뒤 `Ctrl+S`를 눌러 저장하세요. 저장한 메모를 다시 열려면 달력에서 같은 날짜와 일정을 선택하세요.
 
 ## 주요 기능
 
